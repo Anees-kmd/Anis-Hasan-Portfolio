@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anis Hasan – AI/ML Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of Anis Hasan, a final-year AI and machine learning engineering student. Shows deep learning and computer vision projects, skills, education and contact links. Features an interactive eye in the hero. Also known as a developer or resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9eef2;--surface:#f6f9fb;--ink:#0f2233;--muted:#4b6072;--line:#c3d0da;--accent:#2f5bea;--heat:#e8a33d;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a26;--surface:#152433;--ink:#e6eef5;--muted:#9bb0c1;--line:#2a3d50;--accent:#7b9cff;--heat:#f0b455}}
+:root[data-theme="dark"]{--bg:#0e1a26;--surface:#152433;--ink:#e6eef5;--muted:#9bb0c1;--line:#2a3d50;--accent:#7b9cff;--heat:#f0b455}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.125rem/1.65 'Newsreader',Georgia,serif}
+h1,h2,h3,.sans{font-family:'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.02em}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{display:flex;gap:22px;justify-content:flex-end;padding:20px 0;font:500 .95rem 'Bricolage Grotesque',sans-serif;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:40px 0 80px}
+h1{font-size:clamp(2.8rem,7vw,5.2rem);line-height:.98;margin:0 0 20px;font-weight:700}
+.lede{max-width:34em;color:var(--muted);margin:0 0 24px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{font:500 1rem 'Bricolage Grotesque',sans-serif;padding:11px 20px;border-radius:999px;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.p{background:var(--ink);color:var(--bg)}
+.eyebox{background:var(--surface);border:1.5px solid var(--line);border-radius:28px;padding:18px;text-align:center;user-select:none;touch-action:none}
+.eyebox svg{width:100%;height:auto;display:block;cursor:pointer}
+.status{font:500 .95rem 'Bricolage Grotesque',sans-serif;color:var(--muted);min-height:3.2em;margin:6px 0 0}
+.status b{color:var(--ink)}
+.status.alert b{color:#d4452f}
+section{padding:64px 0;border-top:1.5px solid var(--line)}
+h2{font-size:2rem;margin:0 0 28px}
+.proj{display:grid;grid-template-columns:200px 1fr;gap:12px 36px;padding:28px 0;border-bottom:1px solid var(--line)}
+.proj:last-child{border-bottom:0}
+.proj h3{font-size:1.5rem;margin:0 0 6px}
+.stack{font:500 .9rem 'Bricolage Grotesque',sans-serif;color:var(--muted)}
+.proj p{margin:0 0 10px;max-width:38em}
+.proj .tag{font:700 .85rem 'Bricolage Grotesque',sans-serif;color:var(--accent)}
+.skills{display:grid;grid-template-columns:200px 1fr;gap:14px 36px}
+.skills dt{font:700 1rem 'Bricolage Grotesque',sans-serif}
+.skills dd{margin:0;color:var(--muted)}
+.edu{display:grid;gap:18px}
+.edu div{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px}
+.edu span{color:var(--muted)}
+.contact a.mail{font:700 clamp(1.5rem,4.5vw,2.8rem) 'Bricolage Grotesque',sans-serif;word-break:break-all;display:inline-block;margin-bottom:16px}
+footer{padding:30px 0 50px;color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.proj,.skills{grid-template-columns:1fr}nav{justify-content:flex-start}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+
+<header class="hero">
+<div>
+<h1>Anis Hasan</h1>
+<p class="lede">Final-year AI &amp; ML student who builds deep learning and computer vision systems end to end: model training, Flask APIs and live web demos. Looking for internships in software engineering, AI/ML engineering or data science.</p>
+<div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<div class="eyebox">
+<svg id="eye" viewBox="0 0 300 180" role="img" aria-label="Interactive eye. Move your pointer to make it look around, press and hold to close it.">
+<defs><clipPath id="lens"><path d="M20 90 Q150 -10 280 90 Q150 190 20 90Z"/></clipPath>
+<radialGradient id="heat"><stop offset="0" stop-color="#e8a33d" stop-opacity=".9"/><stop offset="1" stop-color="#e8a33d" stop-opacity="0"/></radialGradient></defs>
+<path d="M20 90 Q150 -10 280 90 Q150 190 20 90Z" fill="#f6f9fb" stroke="#0f2233" stroke-width="3"/>
+<g clip-path="url(#lens)">
+<g id="iris"><circle cx="150" cy="90" r="46" fill="#2f5bea"/><circle cx="150" cy="90" r="46" fill="url(#heat)"/><circle cx="150" cy="90" r="20" fill="#0f2233"/><circle cx="140" cy="80" r="6" fill="#fff"/></g>
+<rect id="lid" x="0" y="-5" width="300" height="100" fill="#0f2233" style="transform-origin:150px 0;transform:scaleY(0);transition:transform .08s"/>
+<rect id="lid2" x="0" y="90" width="300" height="100" fill="#0f2233" style="transform-origin:150px 190px;transform:scaleY(0);transition:transform .08s"/>
+</g>
+<path d="M20 90 Q150 -10 280 90 Q150 190 20 90Z" fill="none" stroke="#0f2233" stroke-width="3"/>
+</svg>
+<p class="status" id="status" aria-live="polite">My drowsiness detector raises an alert after 12 closed-eye frames. Press and hold the eye to try it.</p>
+</div>
+</header>
+
+<section id="projects">
+<h2>Projects</h2>
+<article class="proj">
+<div><span class="tag">Team project</span><div class="stack">Python, PyTorch, EfficientNet-B3, U-Net, OpenCV, Flask</div></div>
+<div><h3>CouncilAI / CouncilMed</h3>
+<p>A privacy-preserving, multi-modal medical diagnostic framework. MRI, CT and X-ray models vote through a consensus ensemble, served as the CouncilMed clinical diagnostics web platform.</p>
+<p>I owned the X-ray modality: classification with two-phase transfer learning on EfficientNet-B3, and U-Net segmentation with CLAHE preprocessing and morphological post-processing. I also added Grad-CAM heatmaps so predictions are interpretable, plus a Flask API for real-time results.</p>
+<p><b>Result:</b> a live demo and a paper prepared for IEEE conference submission.</p></div>
+</article>
+<article class="proj">
+<div><span class="tag">Computer vision</span><div class="stack">Python, PyTorch, OpenCV, MediaPipe, MobileNetV2, YOLOv8, Flask</div></div>
+<div><h3>Driver Eye State &amp; Drowsiness Detection</h3>
+<p>Catches drowsy driving early without intrusive sensors. It fuses MediaPipe eye aspect ratio and blink scores with a custom CNN, a MobileNetV2 classifier and a YOLOv8n-cls model.</p>
+<p>A Flask dashboard streams live video over MJPEG and lets you hot-switch to a mobile camera.</p>
+<p><b>Result:</b> an alert after 12 consecutive closed-eye frames in live video.</p></div>
+</article>
+<article class="proj">
+<div><span class="tag">Full-stack</span><div class="stack">Python, SQL, DBMS</div></div>
+<div><h3>Campus Connect</h3>
+<p>A student collaboration platform for academic resources, announcements and project discussions, built on a relational schema for user profiles, posts and resources.</p>
+<p><b>Result:</b> a working platform that streamlined peer-to-peer communication across the college.</p></div>
+</article>
+<article class="proj">
+<div><span class="tag">Team of four</span><div class="stack">Power BI, Data Visualization, Business Intelligence</div></div>
+<div><h3>Fraud Detection Dashboard</h3>
+<p>An interactive Power BI dashboard, built under faculty guidance, that makes fraud patterns in transaction data easy to spot.</p>
+<p><b>Result:</b> users explore fraud trends visually instead of scanning raw tables.</p></div>
+</article>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl class="skills">
+<dt>Languages</dt><dd>Python, Java, C++, SQL</dd>
+<dt>AI &amp; ML</dt><dd>Machine Learning, Deep Learning, Computer Vision, Transfer Learning, Generative AI, Model Interpretability (Grad-CAM)</dd>
+<dt>Libraries</dt><dd>PyTorch, TensorFlow, OpenCV, MediaPipe, NumPy, Pandas</dd>
+<dt>Backend &amp; web</dt><dd>Flask, REST APIs, HTML, CSS</dd>
+<dt>Data</dt><dd>MySQL, DBMS, Power BI</dd>
+<dt>Tools</dt><dd>Git, GitHub, VS Code, Vercel</dd>
+<dt>Core CS</dt><dd>Data Structures &amp; Algorithms</dd>
+</dl>
+</section>
+
+<section id="education">
+<h2>Education and learning</h2>
+<div class="edu">
+<div><strong class="sans">B.E. Computer Science and Engineering (AI &amp; ML)</strong><span>Sahyadri College of Engineering and Management, Mangaluru · 2024–2027</span></div>
+<div><strong class="sans">Diploma in Mechanical Engineering</strong><span>Sahyadri Polytechnic, Thirthahalli · 2021–2024</span></div>
+<div><strong class="sans">Generative AI Masters 2026: From Python to Gen AI</strong><span>Udemy · 48 hours · July 2026</span></div>
+<div><strong class="sans">Languages</strong><span>English, Kannada, Hindi, Malayalam</span></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Let’s work together</h2>
+<a class="mail" href="mailto:aneeshasan1001@gmail.com">aneeshasan1001@gmail.com</a>
+<div class="btns"><a class="btn" href="https://github.com/Anees-kmd">GitHub</a><a class="btn" href="https://www.linkedin.com/in/anis-hasan-3687a4336">LinkedIn</a><a class="btn" href="tel:+916360339137">+91 63603 39137</a></div>
+</section>
+<footer>© Anis Hasan · Karnataka, India</footer>
+</div>
+
+<script>
+(function(){
+var svg=document.getElementById('eye'),iris=document.getElementById('iris'),lid=document.getElementById('lid'),lid2=document.getElementById('lid2'),st=document.getElementById('status');
+var closed=false,frames=0,raf=null;
+function look(e){var r=svg.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,dx=e.clientX-cx,dy=e.clientY-cy,d=Math.hypot(dx,dy)||1,m=Math.min(d/6,34);
+iris.style.transform='translate('+(dx/d*m)+'px,'+(dy/d*m*.5)+'px)'}
+document.addEventListener('pointermove',look);
+function set(c){var s=c?1:0;lid.style.transform='scaleY('+s+')';lid2.style.transform='scaleY('+s+')'}
+function tick(){frames++;var a=frames>=12;st.className='status'+(a?' alert':'');
+st.innerHTML=a?'<b>Drowsiness alert.</b> '+frames+' closed-eye frames in a row.':'Closed frames in a row: <b>'+frames+' / 12</b>';
+if(closed)raf=requestAnimationFrame(tick)}
+function down(e){e.preventDefault();closed=true;frames=0;set(true);raf=requestAnimationFrame(tick)}
+function up(){if(!closed)return;closed=false;cancelAnimationFrame(raf);set(false);if(frames<12){st.className='status';st.innerHTML='Blink noted. Only <b>'+frames+'</b> frames, so no alert.'}}
+svg.addEventListener('pointerdown',down);window.addEventListener('pointerup',up);window.addEventListener('pointercancel',up);
+svg.setAttribute('tabindex','0');
+svg.addEventListener('keydown',function(e){if((e.key===' '||e.key==='Enter')&&!closed){down(e)}});
+svg.addEventListener('keyup',function(e){if(e.key===' '||e.key==='Enter')up()});
+})();
+</script>
+</body>
+</html>
